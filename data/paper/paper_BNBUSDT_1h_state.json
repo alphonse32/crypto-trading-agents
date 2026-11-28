@@ -9,7 +9,7 @@
   "entry_equity": 9437.754213574564,
   "entry_time": "2026-11-27T15:00:00Z",
   "peak": 10718.515405463164,
-  "max_drawdown": 0.12623595725488831,
+  "max_drawdown": 0.1277289194103039,
   "killed": false,
   "kill_reason": null,
   "current_day": "2026-11-28",
@@ -215,12 +215,12 @@
       "equity_after": 9447.2
     }
   ],
-  "last_processed_time": 1795856400000,
+  "last_processed_time": 1795885200000,
   "created_at": "2026-09-03T00:36:31Z",
-  "updated_at": "2026-11-28T10:51:22Z",
-  "last_close": 551.52,
-  "mtm_equity": 9388.95,
+  "updated_at": "2026-11-28T18:33:22Z",
+  "last_close": 551.78,
+  "mtm_equity": 9393.37,
   "signal": 1,
-  "sma_fast": 555.87,
-  "sma_slow": 551.91
+  "sma_fast": 555.62,
+  "sma_slow": 551.06
 }
