@@ -3,17 +3,17 @@
   "interval": "1h",
   "strategy": "SMA_CROSS_50_200",
   "initial_equity": 10000.0,
-  "equity": 8793.92899594917,
-  "position": 1,
+  "equity": 8229.449632131716,
+  "position": 0,
   "entry_price": 59876.69338499999,
   "entry_equity": 8785.135066953222,
   "entry_time": "2026-12-02T13:00:00Z",
   "peak": 10417.549383232554,
-  "max_drawdown": 0.16048938442788493,
-  "killed": false,
-  "kill_reason": null,
-  "current_day": "2026-12-02",
-  "day_start_equity": 8793.92899594917,
+  "max_drawdown": 0.21003977716896335,
+  "killed": true,
+  "kill_reason": "max_drawdown",
+  "current_day": "2026-12-03",
+  "day_start_equity": 8646.944452474241,
   "trades": [
     {
       "entry_time": "2026-09-04T04:00:00Z",
@@ -77,6 +77,15 @@
       "exit_price": 59322.333995,
       "return_pct": -0.0007235831636935863,
       "pnl": -6.3677465583859885
+    },
+    {
+      "entry_time": "2026-12-02T13:00:00Z",
+      "exit_time": "2026-12-03T07:00:00Z",
+      "side": "LONG",
+      "entry_price": 59876.693385,
+      "exit_price": 56145.463225,
+      "return_pct": -0.06418966585669217,
+      "pnl": -564.4793638174542
     }
   ],
   "journal": [
@@ -287,14 +296,33 @@
       "side": 1,
       "price": 59876.693385,
       "equity_after": 8793.93
+    },
+    {
+      "time": "2026-12-03T07:00:00Z",
+      "action": "CHECK",
+      "target": 0,
+      "allowed": true,
+      "reason": "OK (réduction du risque)"
+    },
+    {
+      "time": "2026-12-03T07:00:00Z",
+      "action": "EXIT",
+      "side": 1,
+      "price": 56145.463225,
+      "equity_after": 8229.45
+    },
+    {
+      "time": "2026-12-03T07:00:00Z",
+      "action": "KILL_SWITCH",
+      "reason": "max_drawdown"
     }
   ],
-  "last_processed_time": 1796227200000,
+  "last_processed_time": 1796317200000,
   "created_at": "2026-08-30T15:06:53Z",
-  "updated_at": "2026-12-02T17:07:04Z",
-  "last_close": 59756.72,
-  "mtm_equity": 8767.53,
-  "signal": 1,
-  "sma_fast": 60013.91,
-  "sma_slow": 59966.87
+  "updated_at": "2026-12-03T18:46:41Z",
+  "last_close": 52810.87,
+  "mtm_equity": 8229.45,
+  "signal": 0,
+  "sma_fast": 58310.08,
+  "sma_slow": 59580.39
 }
