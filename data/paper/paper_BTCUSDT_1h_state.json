@@ -317,12 +317,12 @@
       "reason": "max_drawdown"
     }
   ],
-  "last_processed_time": 1796454000000,
+  "last_processed_time": 1796486400000,
   "created_at": "2026-08-30T15:06:53Z",
-  "updated_at": "2026-12-05T08:58:45Z",
-  "last_close": 44838.61,
+  "updated_at": "2026-12-05T17:43:57Z",
+  "last_close": 43361.3,
   "mtm_equity": 8229.45,
   "signal": 0,
-  "sma_fast": 50570.97,
-  "sma_slow": 57560.47
+  "sma_fast": 48671.22,
+  "sma_slow": 56744.6
 }
