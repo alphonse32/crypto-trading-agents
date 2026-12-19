@@ -4,12 +4,12 @@
   "strategy": "SMA_CROSS_50_200",
   "initial_equity": 10000.0,
   "equity": 9223.476245797132,
-  "position": 0,
-  "entry_price": 73.21659,
-  "entry_equity": 10098.408517021171,
-  "entry_time": "2026-11-27T12:00:00Z",
+  "position": 1,
+  "entry_price": 59.879925,
+  "entry_equity": 9214.252769551334,
+  "entry_time": "2026-12-19T03:00:00Z",
   "peak": 11472.12385929701,
-  "max_drawdown": 0.1960097050100774,
+  "max_drawdown": 0.19882468157018698,
   "killed": false,
   "kill_reason": null,
   "current_day": "2026-12-19",
@@ -199,14 +199,28 @@
       "side": 1,
       "price": 66.94,
       "equity_after": 9223.48
+    },
+    {
+      "time": "2026-12-19T03:00:00Z",
+      "action": "CHECK",
+      "target": 1,
+      "allowed": true,
+      "reason": "OK"
+    },
+    {
+      "time": "2026-12-19T03:00:00Z",
+      "action": "ENTRY",
+      "side": 1,
+      "price": 59.879925,
+      "equity_after": 9223.48
     }
   ],
-  "last_processed_time": 1797638400000,
+  "last_processed_time": 1797656400000,
   "created_at": "2026-09-03T00:36:30Z",
-  "updated_at": "2026-12-19T01:39:47Z",
-  "last_close": 59.05,
-  "mtm_equity": 9223.48,
-  "signal": 0,
-  "sma_fast": 56.48,
-  "sma_slow": 56.74
+  "updated_at": "2026-12-19T06:56:30Z",
+  "last_close": 60.2,
+  "mtm_equity": 9263.51,
+  "signal": 1,
+  "sma_fast": 56.96,
+  "sma_slow": 56.76
 }
