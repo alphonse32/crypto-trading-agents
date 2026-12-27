@@ -275,12 +275,12 @@
       "equity_after": 8030.03
     }
   ],
-  "last_processed_time": 1798358400000,
+  "last_processed_time": 1798383600000,
   "created_at": "2026-09-03T00:26:54Z",
-  "updated_at": "2026-12-27T09:25:07Z",
-  "last_close": 1599.51,
+  "updated_at": "2026-12-27T16:23:59Z",
+  "last_close": 1599.32,
   "mtm_equity": 8030.03,
   "signal": 1,
-  "sma_fast": 1579.97,
-  "sma_slow": 1541.55
+  "sma_fast": 1579.37,
+  "sma_slow": 1542.63
 }
