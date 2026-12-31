@@ -12,7 +12,7 @@
   "max_drawdown": 0.21539763423781555,
   "killed": true,
   "kill_reason": "max_drawdown",
-  "current_day": "2026-12-30",
+  "current_day": "2026-12-31",
   "day_start_equity": 8030.03,
   "trades": [
     {
@@ -275,12 +275,12 @@
       "equity_after": 8030.03
     }
   ],
-  "last_processed_time": 1798664400000,
+  "last_processed_time": 1798682400000,
   "created_at": "2026-09-03T00:26:54Z",
-  "updated_at": "2026-12-30T22:51:46Z",
-  "last_close": 1569.03,
+  "updated_at": "2026-12-31T03:12:10Z",
+  "last_close": 1649.23,
   "mtm_equity": 8030.03,
   "signal": 1,
-  "sma_fast": 1559.57,
-  "sma_slow": 1557.88
+  "sma_fast": 1565.36,
+  "sma_slow": 1561.61
 }
